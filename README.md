@@ -1,5 +1,7 @@
 # Batch molecular-dynamics workflows for PBS clusters
 
+**[Mongelli Labs problem guide](https://github.com/gmongell/mongelli-labs-wolfram)** · [Parallel reductions and benchmarking](https://github.com/gmongell/mongelli-labs-wolfram/blob/main/guides/compute.md) · [Mixture composition](https://github.com/gmongell/mongelli-labs-wolfram/blob/main/guides/mixtures.md)
+
 A historical collection of shell/PBS scripts for preparing, submitting, continuing, and analyzing GROMACS simulations of polymers in mixed solvents. Several files are planning drafts rather than executable workflows.
 
 ## Functions and engineering applications
